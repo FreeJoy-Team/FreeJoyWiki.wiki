@@ -1,6 +1,6 @@
 Device pins can be configured as buttons (digital inputs), analog inputs and digital outputs (LEDs). Pins are configured in the "Pin Config" tab:
 
-![](../images/pins_configuration/pins_tab.png)
+![](../blob/master/images/pins_configuration/pins_tab.png)
 
 ## Connection
 
