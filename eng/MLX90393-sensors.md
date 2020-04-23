@@ -9,7 +9,7 @@ MLX90393 sensors are connected to FreeJoy by 4 signal wires:
 * **SPI_MISO** pin (can be connected only to B4)
 * **SPI_SCK** pin (can be connected only to B3)
 
-![](../images/mlx90393_sensors/mlx90393_pins.png)
+![](https://github.com/FreeJoy-Team/FreeJoyWiki/blob/master/images/mlx90393_sensors/mlx90393_pins.png)
 
 ## Operation
 
@@ -18,7 +18,7 @@ MLX90393 is a 3-axis sensor and each of 3 axes can be set to output axis individ
 * channel 1 - axis Y
 * channel 2 - axis Z
 
-![](../images/mlx90393_sensors/mlx90393_channels.png)
+![](https://github.com/FreeJoy-Team/FreeJoyWiki/blob/master/images/mlx90393_sensors/mlx90393_channels.png)
 
 
 

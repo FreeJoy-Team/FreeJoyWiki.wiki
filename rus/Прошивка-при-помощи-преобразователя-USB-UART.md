@@ -1,10 +1,10 @@
 1. Подключите преобразователь как показано на рисунке ниже:
 
-![](../images/6.jpg)
+![](https://github.com/FreeJoy-Team/FreeJoyWiki/blob/master/images/6.jpg)
 
 1. Установите джампер BOOT0 в позицию 1:
 
-![](../images/7.jpg)
+![](https://github.com/FreeJoy-Team/FreeJoyWiki/blob/master/images/7.jpg)
 
 1. Подключите преобразователь USB-UART к компьютеру;
 1. Запустите программу STM32 Flash Loader Demonstrator;
